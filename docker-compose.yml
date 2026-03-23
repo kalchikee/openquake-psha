@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  openquake:
+    image: openquake/engine:latest
+    container_name: openquake_engine
+    volumes:
+      - ./openquake_inputs:/home/user/inputs
+      - ./results:/home/user/results
+    working_dir: /home/user/inputs
+    command: oq engine --run job.ini --log-level info
+    environment:
+      OQ_DISTRIBUTED: no
+    ports:
+      - "8800:8800"  # OpenQuake WebUI

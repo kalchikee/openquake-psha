@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Southern California Fault Source Model
+  Fault parameters from:
+    - UCERF3 (Field et al. 2014) for slip rates and magnitudes
+    - GEM Global Active Faults Database (Styron & Pagani 2020)
+    - Working Group on California Earthquake Probabilities (WGCEP 2015)
+-->
+<nrml xmlns:gml="http://www.opengis.net/gml"
+      xmlns="http://openquake.org/xmlns/nrml/0.5">
+
+  <sourceModel name="Southern California Fault Sources">
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         San Andreas Fault — Southern Section
+         Slip rate: 20 mm/yr (UCERF3 Table 4)
+         Max magnitude: Mw 7.9 (estimated from surface rupture length)
+         Mechanism: Right-lateral strike-slip
+    ══════════════════════════════════════════════════════════════════════ -->
+    <simpleFaultSource
+      id="SAF_S"
+      name="San Andreas Fault (Southern)"
+      tectonicRegionType="Active Shallow Crust">
+
+      <simpleFaultGeometry>
+        <gml:LineString>
+          <gml:posList>
+            -115.720 32.780
+            -115.820 33.040
+            -116.070 33.240
+            -116.380 33.640
+            -116.850 33.900
+            -117.140 34.020
+            -117.450 34.320
+            -117.720 34.540
+            -118.060 34.820
+            -118.590 35.100
+            -119.060 35.400
+            -119.530 35.700
+          </gml:posList>
+        </gml:LineString>
+        <dip>90</dip>
+        <upperSeismoDepth>0.0</upperSeismoDepth>
+        <lowerSeismoDepth>20.0</lowerSeismoDepth>
+      </simpleFaultGeometry>
+
+      <magScaleRel>WC1994</magScaleRel>
+      <ruptAspectRatio>1.5</ruptAspectRatio>
+
+      <!-- Characteristic earthquake model -->
+      <truncGutenbergRichterMFD
+        aValue="3.2" bValue="1.0"
+        minMag="6.0" maxMag="7.9"/>
+
+      <rake>180</rake>
+
+      <!-- Slip-rate based activity rate -->
+      <slipRate>
+        <gml:pos>20.0 0.0</gml:pos>
+      </slipRate>
+
+    </simpleFaultSource>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         San Jacinto Fault Zone
+         Slip rate: 19 mm/yr (Blisniuk et al. 2021)
+         Max magnitude: Mw 7.3
+         Mechanism: Right-lateral strike-slip
+    ══════════════════════════════════════════════════════════════════════ -->
+    <simpleFaultSource
+      id="SJF"
+      name="San Jacinto Fault Zone"
+      tectonicRegionType="Active Shallow Crust">
+
+      <simpleFaultGeometry>
+        <gml:LineString>
+          <gml:posList>
+            -115.660 32.910
+            -115.820 33.120
+            -116.050 33.380
+            -116.280 33.590
+            -116.530 33.800
+            -116.780 34.020
+            -116.950 34.200
+            -117.030 34.350
+          </gml:posList>
+        </gml:LineString>
+        <dip>85</dip>
+        <upperSeismoDepth>0.0</upperSeismoDepth>
+        <lowerSeismoDepth>18.0</lowerSeismoDepth>
+      </simpleFaultGeometry>
+
+      <magScaleRel>WC1994</magScaleRel>
+      <ruptAspectRatio>1.5</ruptAspectRatio>
+
+      <truncGutenbergRichterMFD
+        aValue="3.0" bValue="1.0"
+        minMag="6.0" maxMag="7.3"/>
+
+      <rake>180</rake>
+
+    </simpleFaultSource>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         Garlock Fault
+         Slip rate: 7 mm/yr (McGill & Sieh 1991)
+         Max magnitude: Mw 7.4
+         Mechanism: Left-lateral strike-slip
+    ══════════════════════════════════════════════════════════════════════ -->
+    <simpleFaultSource
+      id="GRLK"
+      name="Garlock Fault"
+      tectonicRegionType="Active Shallow Crust">
+
+      <simpleFaultGeometry>
+        <gml:LineString>
+          <gml:posList>
+            -118.650 34.750
+            -118.450 34.870
+            -118.050 34.980
+            -117.650 35.100
+            -117.250 35.190
+            -116.850 35.350
+            -116.500 35.460
+          </gml:posList>
+        </gml:LineString>
+        <dip>90</dip>
+        <upperSeismoDepth>0.0</upperSeismoDepth>
+        <lowerSeismoDepth>16.0</lowerSeismoDepth>
+      </simpleFaultGeometry>
+
+      <magScaleRel>WC1994</magScaleRel>
+      <ruptAspectRatio>1.5</ruptAspectRatio>
+
+      <truncGutenbergRichterMFD
+        aValue="2.4" bValue="1.0"
+        minMag="6.0" maxMag="7.4"/>
+
+      <rake>0</rake>
+
+    </simpleFaultSource>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         Elsinore Fault
+         Slip rate: 5 mm/yr (Rockwell et al. 2000)
+         Max magnitude: Mw 7.2
+         Mechanism: Right-lateral strike-slip
+    ══════════════════════════════════════════════════════════════════════ -->
+    <simpleFaultSource
+      id="ELS"
+      name="Elsinore Fault"
+      tectonicRegionType="Active Shallow Crust">
+
+      <simpleFaultGeometry>
+        <gml:LineString>
+          <gml:posList>
+            -116.540 32.700
+            -116.720 32.980
+            -116.850 33.180
+            -117.020 33.450
+            -117.250 33.690
+            -117.480 33.920
+          </gml:posList>
+        </gml:LineString>
+        <dip>85</dip>
+        <upperSeismoDepth>0.0</upperSeismoDepth>
+        <lowerSeismoDepth>15.0</lowerSeismoDepth>
+      </simpleFaultGeometry>
+
+      <magScaleRel>WC1994</magScaleRel>
+      <ruptAspectRatio>1.5</ruptAspectRatio>
+
+      <truncGutenbergRichterMFD
+        aValue="2.2" bValue="1.0"
+        minMag="5.5" maxMag="7.2"/>
+
+      <rake>180</rake>
+
+    </simpleFaultSource>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         Background Seismicity — Area Source
+         Captures diffuse seismicity not associated with mapped faults
+         Parameters from UCERF3 background source model
+    ══════════════════════════════════════════════════════════════════════ -->
+    <areaSource
+      id="SCAL_BG"
+      name="Southern California Background"
+      tectonicRegionType="Active Shallow Crust">
+
+      <areaGeometry>
+        <gml:Polygon>
+          <gml:exterior>
+            <gml:LinearRing>
+              <gml:posList>
+                -120.0 32.5
+                -115.0 32.5
+                -115.0 36.0
+                -120.0 36.0
+                -120.0 32.5
+              </gml:posList>
+            </gml:LinearRing>
+          </gml:exterior>
+        </gml:Polygon>
+        <upperSeismoDepth>0.0</upperSeismoDepth>
+        <lowerSeismoDepth>20.0</lowerSeismoDepth>
+      </areaGeometry>
+
+      <magScaleRel>WC1994</magScaleRel>
+      <ruptAspectRatio>1.5</ruptAspectRatio>
+
+      <!-- Gutenberg-Richter from UCERF3 off-fault seismicity model -->
+      <truncGutenbergRichterMFD
+        aValue="4.5" bValue="0.95"
+        minMag="5.0" maxMag="7.0"/>
+
+      <!-- Focal mechanism mix: 70% strike-slip, 20% thrust, 10% normal -->
+      <nodalPlaneDist>
+        <nodalPlane probability="0.35" strike="45" dip="90" rake="180"/>
+        <nodalPlane probability="0.35" strike="315" dip="90" rake="180"/>
+        <nodalPlane probability="0.20" strike="270" dip="30" rake="90"/>
+        <nodalPlane probability="0.10" strike="90" dip="60" rake="-90"/>
+      </nodalPlaneDist>
+
+      <hypoDepthDist>
+        <hypoDepth probability="0.20" depth="5.0"/>
+        <hypoDepth probability="0.50" depth="10.0"/>
+        <hypoDepth probability="0.30" depth="15.0"/>
+      </hypoDepthDist>
+
+    </areaSource>
+
+  </sourceModel>
+</nrml>

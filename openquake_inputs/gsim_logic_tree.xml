@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  GMPE Logic Tree for Southern California PSHA
+  Tectonic region: Active Shallow Crust
+  Three NGA-West2 models with equal weight (Bozorgnia et al. 2014)
+-->
+<nrml xmlns:gml="http://www.opengis.net/gml"
+      xmlns="http://openquake.org/xmlns/nrml/0.5">
+
+  <logicTree logicTreeID="lt1">
+
+    <logicTreeBranchSet
+      uncertaintyType="gmpeModel"
+      branchSetID="bs1"
+      applyToTectonicRegionType="Active Shallow Crust">
+
+      <!-- Boore, Stewart, Seyhan & Atkinson (2014) — BSSA14 -->
+      <logicTreeBranch branchID="b1">
+        <uncertaintyModel>BooreEtAl2014</uncertaintyModel>
+        <uncertaintyWeight>0.333</uncertaintyWeight>
+      </logicTreeBranch>
+
+      <!-- Campbell & Bozorgnia (2014) — CB14 -->
+      <logicTreeBranch branchID="b2">
+        <uncertaintyModel>CampbellBozorgnia2014</uncertaintyModel>
+        <uncertaintyWeight>0.333</uncertaintyWeight>
+      </logicTreeBranch>
+
+      <!-- Chiou & Youngs (2014) — CY14 -->
+      <logicTreeBranch branchID="b3">
+        <uncertaintyModel>ChiouYoungs2014</uncertaintyModel>
+        <uncertaintyWeight>0.334</uncertaintyWeight>
+      </logicTreeBranch>
+
+    </logicTreeBranchSet>
+
+  </logicTree>
+</nrml>

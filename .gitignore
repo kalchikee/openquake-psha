@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+*.egg-info/
+
+# OpenQuake outputs (large HDF5 files)
+results/**/*.hdf5
+results/**/*.csv
+
+# Data
+data/*.zip
+data/*.gpkg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
