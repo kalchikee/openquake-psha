@@ -1,0 +1,5 @@
+title: "Probabilistic Seismic Hazard Analysis"
+description: "Probabilistic Seismic Hazard Analysis for Southern California using the GEM OpenQuake Engine"
+theme: jekyll-theme-cayman
+show_downloads: true
+google_analytics:
